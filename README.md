@@ -1,4 +1,4 @@
-# Hi, I'm Enas 👋
+# Hi, I'm Enas 🍍
 
 Senior Software Engineering student at the University of Jeddah.
 
@@ -20,6 +20,6 @@ Senior Software Engineering student at the University of Jeddah.
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![NetBeans](https://img.shields.io/badge/NetBeans-1B6AC6?style=for-the-badge&logo=apachenetbeanside&logoColor=white)
 
-## 📫 Reach Me
+##  Reach Me
 
 📧 enasalqarni9@gmail.com
