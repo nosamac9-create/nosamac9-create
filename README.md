@@ -4,9 +4,9 @@ Senior Software Engineering student at the University of Jeddah.
 
 ## About Me
 
-- 🎓 Software Engineering @ University of Jeddah
-- 💡 Always exploring new ideas and building fun side projects
-- 🎮 Gamer, reader, and project-builder at heart
+-  Software Engineering @ University of Jeddah
+-  Always exploring new ideas and building fun side projects
+-  Gamer, reader, and project-builder at heart
 
 ## Languages & Tools
 
